@@ -44,6 +44,12 @@ I'm a final-year BSc student at **UNISA**, combining computer science with appli
 
 > Deadline Hub and Folio ship from a single web codebase wrapped for native platforms, including signing, installers and store-ready legal docs. The two RYINADA projects were built for the organisation.
 
+### 🏆 Achievements
+- 🎓 **Ten distinctions at UNISA**, including Operating Systems and Architecture, Computer Organisation, Data Structures, Introduction to Programming II, Numerical Methods, Mechanics and Calculus of Variations, and Special Relativity and Riemannian Geometry
+- 🔐 **Cisco**: Introduction to Cybersecurity (certified)
+- 🤖 **IBM SkillsBuild**: AI Skills Accelerator and AI Ethics (in progress)
+- 🚀 Shipped real apps to real users: Deadline Hub (Android), Folio (Windows and Android) and a live careers portal for RYINADA
+
 ### 📈 GitHub stats
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Hopenk21&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
