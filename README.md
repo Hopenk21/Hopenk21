@@ -1,16 +1,56 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Hope Nkuna 👋</h1>
+<p align="center"><b>Computer Science &amp; Applied Mathematics student · Software developer · Pretoria, South Africa</b></p>
 
-<!--
-**Hopenk21/Hopenk21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://img.shields.io/badge/BSc-Computer%20Science%20%26%20Applied%20Maths-0f766e?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/UNISA-Final%20Year-1e293b?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Cisco-Intro%20to%20Cybersecurity-1ba0d7?style=for-the-badge&logo=cisco&logoColor=white" />
+  <img src="https://img.shields.io/badge/Status-Open%20to%20graduate%20roles-22c55e?style=for-the-badge" />
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧭 About me
+I'm a final-year BSc student at **UNISA**, combining computer science with applied mathematics. I earned **ten distinctions**, including Operating Systems and Architecture, Data Structures, Numerical Methods and Computer Organisation. I like building practical tools: apps that solve a problem I (or my peers) actually have, shipped as real installable products.
+
+- 🔭 Looking for **graduate / working-student roles** in software, cybersecurity and AI
+- 🔐 Interested in **cybersecurity**; completed Cisco's *Introduction to Cybersecurity*
+- 🤖 Currently working through **IBM SkillsBuild**: AI Skills Accelerator &amp; AI Ethics
+- 📐 Strong maths foundation: numerical methods, calculus of variations, formal languages and automata
+
+### 🛠️ Tech stack
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white" />
+  <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+</p>
+
+### 🚀 Featured projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| 📅 **[Deadline Hub](https://github.com/Hopenk21/DeadlineHub)** | Android app that helps students track deadlines: alarms and notifications, **OCR import** of assignment sheets, weighted grade tracking, signed release builds. Iterated across multiple versions. | React · Vite · Capacitor · Material Design 3 |
+| 📄 **[Folio](https://github.com/Hopenk21/folio)** | Cross-platform **PDF toolkit** for Windows (.exe) and Android: merge, split, reorder, watermark, optimize, PDF↔Word and document scanning. One TypeScript codebase, two native targets. | React · TypeScript · Electron · Capacitor · pdf-lib |
+
+> Both ship from a single web codebase wrapped for native platforms, and I've worked on the release side too: signing, installers and store-ready legal docs.
+
+### 📈 GitHub stats
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Hopenk21&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hopenk21&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+### 🤝 Let's connect
+<p>
+  <a href="mailto:Hnkuna23@gmail.com"><img src="https://img.shields.io/badge/Email-Hnkuna23@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
+
+<p align="center"><i>Always building. Always learning.</i></p>
