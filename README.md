@@ -11,7 +11,7 @@
 ---
 
 ### 🧭 About me
-I'm a final-year BSc student at **UNISA**, combining computer science with applied mathematics. I earned **ten distinctions**, including Operating Systems and Architecture, Data Structures, Numerical Methods and Computer Organisation. I like building practical tools: apps that solve a problem I (or my peers) actually have, shipped as real installable products.
+I'm a final-year BSc student at **UNISA**, combining computer science with applied mathematics. I've earned **14 distinctions**, including Theoretical Computer Science III (97%), Formal Logic III (90%), Techniques of Artificial Intelligence (84%), Operating Systems and Architecture (80%) and Data Structures (80%). I like building practical tools: apps that solve a problem I (or my peers) actually have, shipped as real installable products.
 
 - 🔭 Looking for **graduate / working-student roles** in software, cybersecurity and AI
 - 🔐 Interested in **cybersecurity**; completed Cisco's *Introduction to Cybersecurity*
@@ -45,7 +45,10 @@ I'm a final-year BSc student at **UNISA**, combining computer science with appli
 > Deadline Hub and Folio ship from a single web codebase wrapped for native platforms, including signing, installers and store-ready legal docs. The two RYINADA projects were built for the organisation.
 
 ### 🏆 Achievements
-- 🎓 **Ten distinctions at UNISA**, including Operating Systems and Architecture, Computer Organisation, Data Structures, Introduction to Programming II, Numerical Methods, Mechanics and Calculus of Variations, and Special Relativity and Riemannian Geometry
+- 🎓 **14 distinctions at UNISA** (BSc Computer Science and Applied Mathematics):
+  - **Computer science:** Theoretical Computer Science III (97%), Formal Logic III (90%), Introduction to Programming II (94%), Techniques of Artificial Intelligence (84%), Computer Organisation (84%), Operating Systems and Architecture (80%), Programming: Data Structures (80%), Formal Logic II (75%)
+  - **Applied mathematics:** Numerical Methods II (85%), Special Relativity and Riemannian Geometry (78%), Mechanics and Calculus of Variations (77%), Numerical Methods I (75%), Applied Dynamical Systems (75%)
+  - **Mathematics:** Introduction to Discrete Mathematics (79%)
 - 🔐 **Cisco**: Introduction to Cybersecurity (certified)
 - 🤖 **IBM SkillsBuild**: AI Skills Accelerator and AI Ethics (in progress)
 - 🚀 Shipped real apps to real users: Deadline Hub (Android), Folio (Windows and Android) and a live careers portal for RYINADA
