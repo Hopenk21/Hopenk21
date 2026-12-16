@@ -39,8 +39,10 @@ I'm a final-year BSc student at **UNISA**, combining computer science with appli
 |---|---|---|
 | 📅 **[Deadline Hub](https://github.com/Hopenk21/DeadlineHub)** | Android app that helps students track deadlines: alarms and notifications, **OCR import** of assignment sheets, weighted grade tracking, signed release builds. Iterated across multiple versions. | React · Vite · Capacitor · Material Design 3 |
 | 📄 **[Folio](https://github.com/Hopenk21/folio)** | Cross-platform **PDF toolkit** for Windows (.exe) and Android: merge, split, reorder, watermark, optimize, PDF↔Word and document scanning. One TypeScript codebase, two native targets. | React · TypeScript · Electron · Capacitor · pdf-lib |
+| 💼 **[RYINADA Careers](https://careers.ryinadarural.co.za)** | Career portal built for **RYINADA** (Rural Youth Information Network and Development Agency), a youth empowerment organisation in Limpopo. Searches live South African jobs, learnerships and internships, with filters for field, pay, recency and distance, and saved jobs on the visitor's device. | Node.js · Vercel · Adzuna API |
+| 🎓 **[RYINADA Varsity](https://github.com/Hopenk21/ryinada-varsity)** | University-focused project built for **RYINADA**. | Web |
 
-> Both ship from a single web codebase wrapped for native platforms, and I've worked on the release side too: signing, installers and store-ready legal docs.
+> Deadline Hub and Folio ship from a single web codebase wrapped for native platforms, including signing, installers and store-ready legal docs. The two RYINADA projects were built for the organisation.
 
 ### 📈 GitHub stats
 <p align="center">
